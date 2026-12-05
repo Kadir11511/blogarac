@@ -1,0 +1,9 @@
+# Visual Studio / derleme çıktıları
+.vs/
+bin/
+obj/
+packages/
+*.user
+*.suo
+*.cache
+*.log
